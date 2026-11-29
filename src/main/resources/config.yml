@@ -12,3 +12,8 @@ bounty:
   active: {}
 offers: {}
 claims: {}
+
+clans:
+  max-members: 10
+  max-alliances: 3
+  friendly-fire: false
